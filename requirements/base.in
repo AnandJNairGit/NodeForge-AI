@@ -1,0 +1,10 @@
+# NodeForge AI - Direct Dependencies
+typer
+rich
+chromadb
+fastembed
+ollama
+pydantic
+pydantic-settings
+python-dotenv
+networkx
